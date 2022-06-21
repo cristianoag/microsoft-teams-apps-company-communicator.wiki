@@ -70,7 +70,7 @@ Register three Azure AD application in your tenant's directory: one for author b
 
 1. Go back to "App registrations", then repeat steps 2-5 to create another Azure AD application for the Microsoft Graph app.
     - **Name**: Name of your Teams App - if you are following the template for a default deployment, we recommend "Company Communicator App".
-    - **Supported account types**: Select "Accounts in this organizational directory only(Default Directory only - Single tenant)".
+    - **Supported account types**: Select "Accounts in any organizational directory (Any Azure AD directory - Multitenant)".
     - Leave the "Redirect URI" field blank for now.
 
 
