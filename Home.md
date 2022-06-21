@@ -1,6 +1,6 @@
 # Company Communicator - Community Version
 
-** ATTENTION!!! - This is not the official company communicator app template. It has customizations to the original code. Please do not open issues into the main Company Communicator if you are using this version **
+****ATTENTION!!! - This is not the official company communicator app template. It has customizations to the original code. Please do not open issues into the main Company Communicator if you are using this version****
 
 Company Communicator is a custom Teams app that enables corporate teams to create and send messages intended for multiple teams or large number of employees over chat allowing organization to reach employees right where they collaborate. Utilize this template for multiple scenarios such as new initiative announcements, employee onboarding, modern learning and development or organization-wide broadcasts.  
 
