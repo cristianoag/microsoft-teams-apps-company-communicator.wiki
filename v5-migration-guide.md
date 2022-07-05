@@ -99,7 +99,7 @@ Please refer [step 2](Deployment-Guide) in the Deployment guide for more details
 ### 4. Deploy to your Azure subscription
 1. Click on the **Deploy to Azure** button below.
    
-   [![Deploy to Azure](images/deploybutton.png)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-company-communicator-app%2Fmaster%2FDeployment%2Fazuredeploy.json)
+   [![Deploy to Azure](https://github.com/cristianoag/microsoft-teams-apps-company-communicator/blob/master/Wiki/images/deploybutton.png)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2Fcristianoag%2Fmicrosoft-teams-apps-company-communicator%2Fmaster%2FDeployment%2Fazuredeploy.json)
 
 1. When prompted, log in to your Azure subscription.
     > Please use the same subscription being used for your Company Communicator v4 deployment (from step 1).
