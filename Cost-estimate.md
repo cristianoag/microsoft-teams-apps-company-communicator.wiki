@@ -64,12 +64,13 @@ Resource                                    | Tier          | Load              
 ---                                         | ---           | ---               | --- 
 Storage account (Table)                     | Standard_LRS  | < 1GB data, 45000 operations | $0.045 + $0.01 = $0.05
 Bot Channels Registration                   | F0            | N/A               | Free
-App Service Plan                            | S1            | 744 hours         | $74.40
+App Service Plan                            | S1            | 744 hours         | $146
 App Service (Bot + Tab)                     | -             |                   | (charged to App Service Plan) 
 Azure Function                              | Dedicated     | 10000 executions   | (free up to 1 million executions)
 Service Bus                                 | Basic         | 10000 operations  | $0.05
 Application Insights                        | -             | < 5GB data        | (free up to 5 GB)
-**Total**                                   |               |                   | **$74.50**
+Azure Front Door                            |               |                   | $100
+**Total**                                   |               |                   | **$246.5**
 
 
 ## Estimated load - 1M messages
@@ -116,12 +117,13 @@ Resource                                    | Tier          | Load              
 ---                                         | ---           | ---               | --- 
 Storage account (Table)                     | Standard_LRS  | < 3GB data, 9M operations | $0.14 + $0.32 = $0.46
 Bot Channels Registration                   | F0            | N/A               | Free
-App Service Plan                            | S1            | 744 hours         | $74.40
+App Service Plan                            | S1            | 744 hours         | $146
 App Service (Bot + Tab)                     | -             |                   | (charged to App Service Plan) 
 Azure Function                              | Dedicated     | 1M executions     | (free up to 1 million executions)
 Service Bus                                 | Basic         | 2M operations     | $0.10
 Application Insights                        | -             | < 5GB data        | (free up to 5 GB)
-**Total**                                   |               |                   | **$74.96**
+Azure Front Door                            |               |                   | $100
+**Total**                                   |               |                   | **$246.5**
 
 ## Estimated load - 2M messages
 
@@ -167,9 +169,10 @@ Resource                                    | Tier          | Load              
 ---                                         | ---           | ---               | --- 
 Storage account (Table)                     | Standard_LRS  |  < 6GB data, 18M operations | $0.27 + $0.65 = $0.92
 Bot Channels Registration                   | F0            | N/A               | Free
-App Service Plan                            | S1            | 744 hours         | $74.40
+App Service Plan                            | S1            | 744 hours         | $146
 App Service (Bot + Tab)                     | -             |                   | (charged to App Service Plan) 
 Azure Function                              | Dedicated     | 2M executions     | $5.80 
 Service Bus                                 | Basic         | 2M operations     | $0.20
 Application Insights                        | -             | < 5GB data        | (free up to 5 GB)
-**Total**                                   |               |                   | **$81.32**
+Azure Front Door                            |               |                   | $100
+**Total**                                   |               |                   | **$253**
